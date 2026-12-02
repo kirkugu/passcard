@@ -190,7 +190,7 @@ Physical dimensions are approximate when represented as whole pixels.
 3.  Disable Fit to Page and automatic image scaling.
 4.  If the application ignores PNG resolution metadata, manually set the print dimensions to 85.60 x 53.98 mm.
 5.  Measure the printed card before trimming it to size.
-6.  Use clear shipping take on the front and back of the Pass Card to protect it.
+6.  Use clear shipping tape on the front and back of the Pass Card to protect it.
 
 The card can be printed on paper or cardstock and carried in a wallet. Laminating the card is optional. Avoid public printers and online printing services for cards used with real accounts.
 
