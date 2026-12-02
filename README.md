@@ -25,7 +25,7 @@ The program runs locally. Once your card is printed, no computer, Internet conne
 - Written in Bash using standard GNU/Linux utilities.
 
 ## How It Works
-<img src="https://ugu.com/passcard/samples/chars-1.jpg" height=200>
+<img src="https://ugu.com/passcard/samples/chars-1.jpg" height=250>
 	
 Each Pass Card has two components:
 
@@ -64,7 +64,7 @@ This example is for demonstration only. Never use the example base code, secret,
 
 ### Using Multiple Characters Per Key
 
-<img src="https://ugu.com/passcard/samples/chars-3.jpg" height=200>
+<img src="https://ugu.com/passcard/samples/chars-3.jpg" height=250>
 
 With two or three characters per key, you can use a private selection rule instead of always selecting the first character.
 
