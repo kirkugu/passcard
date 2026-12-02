@@ -42,35 +42,38 @@ Base Code + Personal Secret + Encoded Website Name
 
 ### Example
 
-Suppose your card has a base code of `X7#m2@Kb`, and your personal secret is `Tiger`.
+Suppose your card has a base code of `W$3fT9yv`, and your personal secret is `Tiger`.
 
 To create a password for Amazon, locate each letter of `AMAZON` on your card and substitute its assigned character.
 
 | Website letter | A   | M   | A   | Z   | O   | N   |
 | --- | --- | --- | --- | --- | --- | --- |
-| Card character | k   | 9   | k   | #   | r   | 2   |
+| Card character | J   | d   | J   | h   | K   | +   |
 
 Combine the three components:
 
 ```
-Base code:       X7#m2@Kb
+Base code:       W$3fT9yv
 Personal secret: Tiger
-Encoded website: k9k#r2
+Encoded website: JdJhK+
 
-Password:        X7#m2@KbTigerk9k#r2
+Password:        W$3fT9yvTigerJdJhK+
 ```
 
 This example is for demonstration only. Never use the example base code, secret, or password for an actual account. Choose a strong, randomly generated personal secret instead of a common word.
 
 ### Using Multiple Characters Per Key
 
+<img src="https://ugu.com/passcard/samples/chars-3.jpg" height=200>
+
 With two or three characters per key, you can use a private selection rule instead of always selecting the first character.
 
-For example, with three characters per key, a repeating sequence of `231` tells you to select the second, third, and first characters in succession.
+For example, with three characters per key, a repeating sequence of `321` tells you to select the second, third, and first characters in succession.
 
-| Website letter | G   | O   | O   | G   | L   | E   |
+| Website letter | A   | M   | A   | Z   | O   | N   |
 | --- | --- | --- | --- | --- | --- | --- |
-| Character position | 2   | 3   | 1   | 2   | 3   | 1   |
+| Character position | 3   | 2   | 1   | 3   | 2   | 1   |
+| Card character | Q   | J   | J   | N   | V   | +   |
 
 Use the same rule whenever you reconstruct that password. Characters within each individual key are unique, but characters may repeat across different keys.
 
