@@ -244,9 +244,11 @@ Use multifactor authentication wherever possible. For sensitive accounts, prefer
 
 Bug reports, suggestions, and improvements are welcome. When reporting a rendering issue, include your Linux distribution, Bash version, ImageMagick version, and command-line options. Use a disposable demonstration card rather than a card used for real passwords.
 
-passcard-support (at) ugu (dot) com
 
 ## Acknowledgments
 
 Pass Card follows the general concept of a physical QWERTY-style password reference card, with locally generated mappings and configurable character counts and base code lengths.
 
+## Contact
+
+passcard-support (at) ugu (dot) com
