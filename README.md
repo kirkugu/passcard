@@ -1,7 +1,7 @@
 # PASS CARD
 
 ![Bash](https://img.shields.io/badge/Language-Bash-4EAA25?logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Platform-Linux-blue?logo=linux&logoColor=white) ![WSL](https://img.shields.io/badge/Platform-Windows_WSL-0078D4) ![Offline](https://img.shields.io/badge/Operation-100%25_Offline-green) ![PNG](https://img.shields.io/badge/Output-PNG-blue)  ![Card Size](https://img.shields.io/badge/Card_Size-CR80-lightgrey)  
-![Free](https://img.shields.io/badge/Cost-Free-green) ![Privacy](https://img.shields.io/badge/Privacy-Local_Generation-green) ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+![Free](https://img.shields.io/badge/Cost-Free-green) ![Privacy](https://img.shields.io/badge/Privacy-Local_Generation-green) ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
 ### An Offline Password Reference Card
 
@@ -243,6 +243,8 @@ Use multifactor authentication wherever possible. For sensitive accounts, prefer
 ## Contributions
 
 Bug reports, suggestions, and improvements are welcome. When reporting a rendering issue, include your Linux distribution, Bash version, ImageMagick version, and command-line options. Use a disposable demonstration card rather than a card used for real passwords.
+
+passcard-support (at) ugu (dot) com
 
 ## Acknowledgments
 
